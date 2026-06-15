@@ -1,0 +1,15 @@
+.git
+.agents
+.codex
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+.venv
+venv
+env
+dist
+build
+*.egg-info
